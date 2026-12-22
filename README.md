@@ -1,40 +1,62 @@
-<div align="center">
+<a id="top"></a>
 
-<img src="docs/images/banner.webp" alt="Superstore Sales Dashboard: four years of store sales, explored in Excel" width="100%" />
+<p align="center">
+  <img src="docs/images/banner.webp" alt="Superstore Sales Dashboard: four years of store sales, explored in Excel" width="100%" />
+</p>
 
-**An interactive Excel dashboard over 2.26 million in store sales from 2015 to 2018.**
+<p align="center">
+  <img src="https://img.shields.io/badge/tool-Excel-1D6F42?style=flat-square" alt="tool: Excel" />
+  <img src="https://img.shields.io/badge/period-2015%20to%202018-1D6F42?style=flat-square" alt="period: 2015 to 2018" />
+  <img src="https://img.shields.io/badge/sales-2.26%20million-1D6F42?style=flat-square" alt="sales: 2.26 million" />
+</p>
 
-<img src="https://img.shields.io/badge/Excel-1D6F42?style=for-the-badge" alt="Excel" />
-<img src="https://img.shields.io/badge/Power%20Query-1D6F42?style=for-the-badge" alt="Power Query" />
-<img src="https://img.shields.io/badge/PivotTables-1D6F42?style=for-the-badge" alt="PivotTables" />
+<p align="center">
+  <a href="#overview"><b>Overview</b></a> &nbsp;•&nbsp; <a href="#findings"><b>Findings</b></a> &nbsp;•&nbsp; <a href="#getting-started"><b>Getting started</b></a> &nbsp;•&nbsp; <a href="#limitations"><b>Limitations</b></a>
+</p>
 
-</div>
+<p align="center">
+  <img src="docs/images/dashboard.webp" alt="Excel dashboard with total revenue, monthly trend, and sales by category, region and segment" width="100%" />
+</p>
 
-<img src="docs/images/dashboard.webp" alt="Excel dashboard with total revenue, monthly trend, and sales by category, region and segment" width="100%" />
+## Overview
 
-## What it shows
+An interactive Excel dashboard over 2.26 million in store sales from 2015 to 2018. The slicers filter every chart by region, category or segment.
+
+## Findings
 
 | Question | Answer |
-|---|---|
+| :--- | :--- |
 | Which category sells most? | Technology, 827,456 |
 | Which region sells most? | West, 710,220 |
 | Which customers buy most? | Consumers, 1,148,061, about half of all sales |
 | When do sales peak? | November, 350,162, and they stay high in December |
 
-The slicers filter every chart by region, category or segment.
+## How it works
 
-## Open it
-
-1. Download [`Superstore_Dashboard.xlsx`](Superstore_Sales_Dashboard/Superstore_Dashboard.xlsx).
-2. Open it in Excel on a computer. Slicers may not work in other spreadsheet apps.
-3. Click a slicer button to filter the page.
+Pivot tables summarise the sales data, and every chart on the dashboard reads from them.
 
 <details>
-<summary>The pivot tables behind the charts</summary>
+<summary><b>See the pivot tables behind the charts</b></summary>
+
+<br />
 
 <img src="docs/images/pivot-tables.webp" alt="Pivot tables of sales by category, region, segment and month" width="100%" />
 
 </details>
+
+## Built with
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Excel-1D6F42?style=for-the-badge" alt="Excel" />
+  <img src="https://img.shields.io/badge/Power%20Query-1D6F42?style=for-the-badge" alt="Power Query" />
+  <img src="https://img.shields.io/badge/PivotTables-1D6F42?style=for-the-badge" alt="PivotTables" />
+</p>
+
+## Getting started
+
+1. Download [`Superstore_Dashboard.xlsx`](Superstore_Sales_Dashboard/Superstore_Dashboard.xlsx).
+2. Open it in Excel on a computer. Slicers may not work in other spreadsheet apps.
+3. Click a slicer button to filter the page.
 
 ## Limitations
 
@@ -42,8 +64,12 @@ The "Number of Orders" card counts the 9,800 rows in the data, and each row is o
 
 ## Data
 
-Superstore Sales dataset from Kaggle.
+The data is the Superstore Sales dataset from Kaggle.
 
-## Author
+---
 
-Built by **Mahmoud Nagiub**, Software Engineering student at the Egyptian Chinese University. More projects on [my GitHub profile](https://github.com/MahmoudNagiubX).
+<p align="center">
+  Built by <a href="https://github.com/MahmoudNagiubX"><b>Mahmoud Nagiub</b></a>, Software Engineering student at the Egyptian Chinese University
+  <br />
+  <a href="https://github.com/MahmoudNagiubX">GitHub</a> &nbsp;•&nbsp; <a href="https://www.linkedin.com/in/mahmoudnagiubb/">LinkedIn</a> &nbsp;•&nbsp; <a href="#top">Back to top</a>
+</p>
