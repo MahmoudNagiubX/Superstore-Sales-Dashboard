@@ -22,6 +22,13 @@
 
 An interactive Excel dashboard over 2.26 million in store sales from 2015 to 2018. The slicers filter every chart by region, category or segment.
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/animated/months-dark.svg" />
+    <img src="docs/animated/months-light.svg" alt="Bars of sales for each month grow, a line joins them, and November is marked as the peak." width="100%" />
+  </picture>
+</p>
+
 ## Findings
 
 | Question | Answer |
