@@ -67,7 +67,8 @@ Pivot tables summarise the sales data, and every chart on the dashboard reads fr
 
 ## Limitations
 
-The "Number of Orders" card counts the 9,800 rows in the data, and each row is one product in an order. There are 4,922 different orders, so the average order is worth about 459, not the 231 on the card, which is the average per row.
+- The pictures here were taken before a correction to the two order cards. They show 9,800 orders and an average of 231, which count every product row. The workbook now counts the 4,922 different orders, with an average order value of 459.
+- The three cards at the top show the whole data set and don't change with the slicers.
 
 ## Data
 

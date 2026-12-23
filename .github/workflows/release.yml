@@ -1,0 +1,38 @@
+# Publishes the workbook as a GitHub release. Run it by hand from the Actions tab.
+name: Release
+
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: Release tag, for example v1.0.1
+        required: true
+        default: v1.0.1
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      VERSION: ${{ inputs.version }}
+    steps:
+      - uses: actions/checkout@v7
+      - name: Check the version
+        run: '[[ "$VERSION" =~ ^v[0-9]+\.[0-9]+\.[0-9]+$ ]]'
+      - name: Publish
+        run: |
+          cat > notes.md <<'EOF'
+          An interactive Excel dashboard over 2.26 million in store sales from 2015 to 2018.
+
+          The order cards now count each order once: 4,922 orders, worth 459 on average. They used to count product rows.
+
+          ### Open it
+
+          1. Download `Superstore_Dashboard.xlsx` below.
+          2. Open it in Excel on a computer.
+          3. Click a slicer to filter every chart by region, category or segment.
+          EOF
+          gh release create "$VERSION" Superstore_Sales_Dashboard/Superstore_Dashboard.xlsx --target "$GITHUB_SHA" --title "Superstore Sales Dashboard $VERSION" --notes-file notes.md
